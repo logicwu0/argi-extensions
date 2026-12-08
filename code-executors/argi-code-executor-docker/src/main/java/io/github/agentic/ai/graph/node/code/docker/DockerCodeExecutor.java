@@ -15,12 +15,12 @@
  */
 package io.github.agentic.ai.graph.node.code.docker;
 
-import io.github.agentic.ai.graph.node.code.CodeExecutor;
-import io.github.agentic.ai.graph.node.code.entity.CodeBlock;
-import io.github.agentic.ai.graph.node.code.entity.CodeExecutionConfig;
-import io.github.agentic.ai.graph.node.code.entity.CodeExecutionResult;
-import io.github.agentic.ai.graph.utils.CodeUtils;
-import io.github.agentic.ai.graph.utils.FileUtils;
+import io.github.agentic.ai.workflow.graph.node.code.CodeExecutor;
+import io.github.agentic.ai.workflow.graph.node.code.entity.CodeBlock;
+import io.github.agentic.ai.workflow.graph.node.code.entity.CodeExecutionConfig;
+import io.github.agentic.ai.workflow.graph.node.code.entity.CodeExecutionResult;
+import io.github.agentic.ai.workflow.graph.node.code.CodeUtils;
+import io.github.agentic.ai.workflow.graph.node.code.FileUtils;
 import com.github.dockerjava.api.DockerClient;
 import com.github.dockerjava.api.async.ResultCallbackTemplate;
 import com.github.dockerjava.api.command.CreateContainerCmd;
